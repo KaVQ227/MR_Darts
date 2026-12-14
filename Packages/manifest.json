@@ -1,4 +1,13 @@
 {
+  "scopedRegistries": [
+    {
+      "name": "OpenUPM",
+      "url": "https://package.openupm.com",
+      "scopes": [
+        "com.coplaydev.unity-mcp"
+      ]
+    }
+  ],
   "dependencies": {
     "com.unity.ai.navigation": "2.0.10",
     "com.unity.collab-proxy": "2.11.3",
@@ -45,13 +54,13 @@
     "com.unity.modules.vr": "1.0.0",
     "com.unity.modules.wind": "1.0.0",
     "com.unity.modules.xr": "1.0.0",
-    "com.coplaydev.unity-mcp": "file:E:/Programs/MR-Dartz-Dependencies/com.coplaydev.unity-mcp-10.3.0",
-    "com.meta.xr.sdk.core": "file:E:/Programs/MR-Dartz-Dependencies/com.meta.xr.sdk.core-209.0.0",
-    "com.unity.nuget.newtonsoft-json": "file:E:/Programs/MR-Dartz-Dependencies/com.unity.nuget.newtonsoft-json-3.2.2",
-    "com.unity.xr.core-utils": "file:E:/Programs/MR-Dartz-Dependencies/com.unity.xr.core-utils-2.6.0",
-    "com.unity.xr.hands": "file:E:/Programs/MR-Dartz-Dependencies/com.unity.xr.hands-1.9.0",
-    "com.unity.xr.legacyinputhelpers": "file:E:/Programs/MR-Dartz-Dependencies/com.unity.xr.legacyinputhelpers-3.0.1",
-    "com.unity.xr.management": "file:E:/Programs/MR-Dartz-Dependencies/com.unity.xr.management-4.7.0",
-    "com.unity.xr.openxr": "file:E:/Programs/MR-Dartz-Dependencies/com.unity.xr.openxr-1.19.0"
+    "com.coplaydev.unity-mcp": "10.3.0",
+    "com.meta.xr.sdk.core": "209.0.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
+    "com.unity.xr.core-utils": "2.6.0",
+    "com.unity.xr.hands": "1.9.0",
+    "com.unity.xr.legacyinputhelpers": "3.0.1",
+    "com.unity.xr.management": "4.7.0",
+    "com.unity.xr.openxr": "1.19.0"
   }
 }
