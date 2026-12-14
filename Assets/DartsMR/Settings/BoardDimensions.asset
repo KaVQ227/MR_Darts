@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436853cb9dffbc54291fc40f3cc0038b, type: 3}
+  m_Name: BoardDimensions
+  m_EditorClassIdentifier: Assembly-CSharp::DartsMR.DartboardDimensions
+  BoardRadius: 0.2255
+  DoubleOuterRadius: 0.17
+  TripleOuterRadius: 0.1074
+  RingWidth: 0.008
+  OuterBullRadius: 0.0159
+  InnerBullRadius: 0.00635
+  CenterHeight: 1.73
+  ThrowDistance: 2.37
+  BoardThickness: 0.04
